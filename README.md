@@ -2,7 +2,7 @@
 
 Repositório central com todos os projetos de sites e sistemas desenvolvidos pela **GFSites**, contendo documentação, tecnologias utilizadas e links oficiais de produção na **Vercel**.
 
-> **Última atualização:** 24/10/2026
+> **Última atualização:** 28/12/2026
 
 ---
 
@@ -127,6 +127,14 @@ Repositório central com todos os projetos de sites e sistemas desenvolvidos pel
 
 ---
 
+### 17. ⚖️ DEBORA DEOLA — ADVOCACIA
+- **Link Oficial:** [https://debora-deola-advocacia.vercel.app](https://debora-deola-advocacia.vercel.app)
+- **Instagram:** [@debora_deola.adv](https://www.instagram.com/debora_deola.adv/)
+- **Descrição:** Portfólio institucional editorial para a Dra. Debora Deola — Advogada (Mato Grosso e Atendimento Online), com foco em orientação jurídica clara e humanizada nas áreas de Direito de Família, Inventário, Sucessões e Direito Civil, integrado ao WhatsApp `(65) 99270-3911` e publicações reais do Instagram.
+- **Tecnologias:** Next.js 15, React 19, TypeScript, Tailwind CSS v4, GSAP + ScrollTrigger, Lucide Icons.
+
+---
+
 ## 🔧 Projetos Internos / Testes
 
 | # | Projeto | URL | Status |
@@ -142,10 +150,10 @@ Repositório central com todos os projetos de sites e sistemas desenvolvidos pel
 
 ## 📋 Resumo Rápido
 
-| Total de Projetos de Clientes | 16 |
+| Total de Projetos de Clientes | 17 |
 |-------------------------------|-----|
 | Total de Projetos Internos/Testes | 6 |
-| **Total Geral na Vercel** | **22** |
+| **Total Geral na Vercel** | **23** |
 | Projetos com Deploy Protegido (⚠️) | 2 (Dente Sim, Brandão Imóveis) |
 
 ---

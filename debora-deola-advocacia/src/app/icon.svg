@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" fill="#1B2A22"/>
+  <rect x="3" y="3" width="58" height="58" stroke="#C5B08B" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="15" y="41" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="400" fill="#C5B08B">D</text>
+  <text x="27" y="46" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="400" fill="#EAE3D2" fill-opacity="0.92">D</text>
+</svg>
