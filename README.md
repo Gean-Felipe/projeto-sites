@@ -135,6 +135,14 @@ Repositório central com todos os projetos de sites e sistemas desenvolvidos pel
 
 ---
 
+### 18. ⚖️ DR. TALES CANDIDO PAIVA — ADVOGADO
+- **Link Oficial:** [https://tales-candido-paiva.vercel.app](https://tales-candido-paiva.vercel.app)
+- **Instagram:** [@talescandido_adv](https://www.instagram.com/talescandido_adv/)
+- **Descrição:** Site institucional editorial para o Dr. Tales Candido Paiva — Advogado, com atendimento jurídico em todo o Brasil nas áreas de Direito de Família, Sucessões, Direito Cível e Direito do Trabalho, modal de agendamento personalizado via WhatsApp `(32) 99811-7834`, FAQ interativo e galeria/embed do Instagram.
+- **Tecnologias:** HTML5, CSS3, JavaScript (Vanilla), fontes self-hosted (Cormorant Garamond e Manrope), Vercel Static Hosting.
+
+---
+
 ## 🔧 Projetos Internos / Testes
 
 | # | Projeto | URL | Status |
@@ -150,10 +158,10 @@ Repositório central com todos os projetos de sites e sistemas desenvolvidos pel
 
 ## 📋 Resumo Rápido
 
-| Total de Projetos de Clientes | 17 |
+| Total de Projetos de Clientes | 18 |
 |-------------------------------|-----|
 | Total de Projetos Internos/Testes | 6 |
-| **Total Geral na Vercel** | **23** |
+| **Total Geral na Vercel** | **24** |
 | Projetos com Deploy Protegido (⚠️) | 2 (Dente Sim, Brandão Imóveis) |
 
 ---
